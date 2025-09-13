@@ -1,0 +1,537 @@
+intro.html:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heading</title>
+</head>
+<body>
+    <h1>Lorem ipsum dolor sit amet consectetur.</h1> <!-- heading 1 -->
+    <h2>Lorem ipsum dolor sit.</h2> <!-- heading 2 -->
+    <h3>Lorem ipsum dolor sit.</h3> <!-- heading 3 -->
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Delectus, ratione quis, officia, possimus voluptatem eveniet dolorem repudiandae facere laboriosam quia nobis hic! Earum, numquam, adipisci porro quis minima quam, quasi temporibus minus totam odio in atque quos obcaecati veniam nostrum perferendis itaque quod doloremque dignissimos eum distinctio amet nobis unde.</p>
+    <!-- paragraph tag -->
+    <img src="./wallpaperflare.com_wallpaper.jpg" alt="batman" width="200" height="100"> <!-- image tag -->
+    <a href="https://www.google.com">Google</a> <!-- anchor tag -->
+    <a href="mailto:example@example.com">Email</a> <!-- email anchor tag -->
+    <a href="tel:+1234567890">Phone</a> <!-- phone anchor tag -->
+    <br> <!-- break tag -->
+    <hr> <!-- horizontal rule tag -->
+    <a href="./introduction html.html" title="Introduction HTML">Introduction HTML</a> <!--tooltip:title-->
+    
+</body>
+</html>
+
+heading.html:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Lorem ipsum dolor sit amet.</h1>  <!-- heading 1  -->
+    <p>Lorem ipsum dolor <strong>sit</strong> amet <b>consectetur</b> adipisicing elit.</p> <!-- paragraph tag with bold and strong -->
+    <hr> <!-- horizontal rule tag -->
+    <h2>Lorem ipsum dolor sit amet consectetur.</h2>  <!-- heading 2 -->
+    <p>Lorem ipsum <em>dolor</em> sit <i>amet</i> consectetur adipisicing elit.</p> <!-- paragraph tag with italic and emphasis -->
+    <!-- unordered list -->
+    <ul>
+        <li>orange</li>
+        <li>mango</li>
+        <li>banana</li>
+    </ul>
+    <!-- ordered list -->
+    <ol>
+        <li>processor</li>
+        <li>motherboard</li>
+        <li>RAM</li>
+    </ol>
+    <!-- nested list -->
+    <ul>
+        <li>
+            fruits
+            <ol>
+                <li>orange</li>
+                <li>mango</li>
+                <li>banana</li>
+            </ol>
+        </li>
+        <li>
+            vegetables
+            <ol>
+                <li>carrot</li>
+                <li>potato</li>
+                <li>onion</li>
+            </ol>
+        </li>
+    </ul>
+    <!-- description list -->
+    <dl> 
+        <dt>HTML:</dt>
+        <dd>Hypertext Markup Language</dd>
+        <dt>CSS:</dt>
+        <dd>Cascading Style Sheets</dd>
+        <dt>JS:</dt>
+        <dd>JavaScript</dd>
+    </dl>
+    <!-- horizontal list -->
+    <nav>
+        <a href="#">Home</a> |
+        <a href="#">About</a> |
+        <a href="#3">Services</a> |
+        <a href="#4">Contact</a>
+    </nav>
+    <!-- container : div-->
+    <div>
+        <h1>block level elements</h1>
+        <ul>
+            <li>div</li>
+            <li>h1, h2, h3, h4, h5, h6</li>
+            <li>p</li>
+            <li>ul, ol, li</li>
+            <li>table</li>
+            <li>form</li>
+        </ul>
+    </div>
+    <div>
+        <h1>inline elements</h1>
+        <ol>
+            <li>span</li>
+            <li>a</li>
+            <li>img</li>
+            <li>strong</li>
+            <li>em</li>
+            <li>br</li>
+        </ol>
+    </div>
+
+    <h2 id="4"> a new heading:contact</h2>
+    <h2 id="3"> a new heading:service</h2>
+    
+</body>
+</html>
+
+table.html:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <td>column 1</td>
+            <td>column 2</td>
+            <td>column 3</td>
+        </tr>
+    </table>
+    <table border="1" style="padding: 10px; border-color: blue;">
+        <tr bgcolor="lightgrey">
+            <th >name</th>
+            <th>email</th>
+            <th>age</th>
+        </tr>
+        <tr bgcolor="lightgreen">
+            <td >John Doe</td>
+            <td>john@example.com</td>
+            <td>30</td>
+        </tr>
+        <tr bgcolor="lightyellow">
+            <td >Jane Smith</td>
+            <td>jane@example.com</td>
+            <td>25</td>
+        </tr>
+    </table>
+</body>
+</html>
+
+form.html:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Practice (Organized)</title>
+</head>
+<body>
+
+    <!-- 1. Simple Login Form -->
+    <h1>Login Form</h1>
+    <form>
+        <!-- Text Input -->
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username">
+        <br><br>
+
+        <!-- Password Input -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <br><br>
+
+        <!-- Date Input -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <!-- Submit & Reset -->
+        <button type="submit">Login</button>
+        <button type="reset">Reset</button>
+    </form>
+
+    <hr>
+
+    <!-- 2. Email Subscription -->
+    <h2>Email Subscription</h2>
+    <form>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <br><br>
+
+        <!-- Checkbox -->
+        <input type="checkbox" id="subscribe" name="subscribe">
+        <label for="subscribe">Subscribe to newsletter</label>
+        <br><br>
+
+        <button type="submit">Subscribe</button>
+    </form>
+
+    <hr>
+
+    <!-- 3. Feedback Form -->
+    <h2>Feedback</h2>
+    <form>
+        <!-- Textarea -->
+        <label for="message">Your Feedback:</label><br>
+        <textarea id="message" name="message" rows="6" cols="30" placeholder="Write your comments..."></textarea>
+        <br><br>
+
+        <button type="submit">Send Feedback</button>
+    </form>
+
+    <hr>
+
+    <!-- 4. Gender Selection -->
+    <h2>Select Gender</h2>
+    <form>
+        <!-- Radio Buttons -->
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <hr>
+    <div>
+    <!-- 5. Favorite Game Selection -->
+    <h2>Favourite Game</h2>
+    <form>
+        <label for="games">Choose a game:</label>
+        <select id="games" name="games">
+            <option value="cricket">Cricket</option>
+            <option value="football">Football</option>
+            <option value="basketball">Basketball</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+    </div>
+</body>
+</html>
+
+sementics.html:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Page</title>
+</head>
+<body>
+    <header>
+            <h1>Learn to create website</h1>
+            <nav>
+                <a href="#">Tables</a> |
+                <a href="#">Semantics</a> |
+                <a href="#">Forms</a> |
+            </nav>
+            <h2>HTML Semantics</h2>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#">Tables</a></li>
+            <li><a href="#">Semantics</a></li>
+            <li><a href="#">Forms</a></li>
+        </ul>
+    </nav>
+
+    <article>
+        <h1>Lorem ipsum dolor sit amet.</h1>
+        <h3>Lorem, ipsum dolor sit amet consectetur adipisicing.</h3>
+        <h2><time datetime="2023-10-01">October 1, 2023</time></h2>
+        <section>
+            <p>Lorem ipsum dolor sit amet.</p>
+        </section>
+        <section>
+            <code>
+                console.log("Hello World");
+            </code>
+        </section>
+    </article>
+
+    <footer>
+        <p>Copyright &copy; 2023</p>
+        <address>
+            <p>About us: <br>
+                email:  <a href="mailto:info@example.com">info@example.com</a></p>
+                <p>Phone: <a href="tel:+1234567890">+1 234 567 890</a></p>
+                <p>Location: 123 Main St, Anytown, USA</p>
+        </address>
+    </footer>
+</body>
+</html>
+
+media.html:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Media Learning</h1>
+    <img src="./wallpaperflare.com_wallpaper.jpg" alt="batman" width="300" height="200" title="batman">
+    <p>this is a picture of batman</p>
+    <br><br>
+    <figure>
+        <img src="./wallpaperflare.com_wallpaper.jpg" alt="batman" width="300" height="200" title="batman">
+        <figcaption>This is a picture of batman</figcaption>
+    </figure>
+
+    <figure>
+        <video height="200" width="300" controls>
+            <source src="./VID_20250404_134621.mp4" type=" video/mp4">
+        </video>
+    </figure>
+</body>
+</html>
+
+atia.html:
+<!--not learn,just normally show-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>ARIA Learning</h1>
+    <button aria-pressed="false" onclick="this.setAttribute('aria-pressed', this.getAttribute('aria-pressed') === 'true' ? 'false' : 'true')">
+        Toggle Button
+    </button>
+</body>
+</html>
+
+HTML\html_form_pracrice_from_chatgpt_level_1_to_3
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Forms Practice</title>
+</head>
+<body>
+  <h1>HTML Forms Practice (Serial)</h1>
+
+  <!-- ================== LEVEL 1 ================== -->
+  <h2>Level 1: Basic Forms</h2>
+
+  <!-- 1. Login Form -->
+  <h3>Login Form</h3>
+  <form>
+    <label>Email: <input type="text" name="email"></label><br><br>
+    <label>Password: <input type="password" name="password"></label><br><br>
+    <label>Date of Birth: <input type="date" name="dob"></label><br><br>
+    <button type="submit">Login</button>
+    <button type="reset">Reset</button>
+  </form>
+  <hr>
+
+  <!-- 2. Email Subscription -->
+  <h3>Email Subscription</h3>
+  <form>
+    <label>Email: <input type="email" name="email"></label>
+    <br><br>
+    <input type="checkbox" name="subscribe" id="subscribe">
+    <label for="subscribe">Subscribe to newsletter</label><br><br>
+    <button type="submit">Submit</button>
+  </form>
+  <hr>
+
+  <!-- 3. Feedback -->
+  <h3>Feedback Form</h3>
+  <form>
+    <textarea name="message" rows="5" cols="30" placeholder="Write your feedback..."></textarea><br><br>
+    <button type="submit">Submit</button>
+  </form>
+  <hr>
+
+  <!-- 4. Gender Selection -->
+  <h3>Gender Selection</h3>
+  <form>
+    <input type="radio" name="gender" id="male" value="male">
+    <label for="male">Male</label>
+    <input type="radio" name="gender" id="female" value="female">
+    <label for="female">Female</label><br><br>
+    <button type="submit">Submit</button>
+  </form>
+  <hr>
+
+  <!-- 5. Favorite Game -->
+  <h3>Favorite Game</h3>
+  <form>
+    <label for="games">Choose your game:</label>
+    <select name="games" id="games">
+      <option value="cricket">Cricket</option>
+      <option value="football">Football</option>
+      <option value="basketball">Basketball</option>
+    </select><br><br>
+    <button type="submit">Submit</button>
+  </form>
+  <hr>
+
+  <!-- ================== LEVEL 2 ================== -->
+  <h2>Level 2: Mini Projects</h2>
+
+  <!-- Signup Form -->
+  <h3>Signup Form</h3>
+  <form>
+    <label>Full Name: <input type="text" name="name"></label><br><br>
+    <label>Email: <input type="email" name="email"></label><br><br>
+    <label>Password: <input type="password" name="password"></label><br><br>
+    <label>Confirm Password: <input type="password" name="confirm"></label><br><br>
+    <label>Date of Birth: <input type="date" name="dob"></label><br><br>
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female<br><br>
+    <input type="checkbox" name="terms"> I accept Terms & Conditions<br><br>
+    <button type="submit">Signup</button>
+  </form>
+  <hr>
+
+  <!-- ================== LEVEL 3 ================== -->
+  <h2>Level 3: Bigger Project</h2>
+
+  <!-- Job Application Form -->
+  <h3>Job Application Form</h3>
+  <form>
+    <label>Full Name: <input type="text" name="name"></label><br><br>
+    <label>Email: <input type="email" name="email"></label><br><br>
+    <label>Phone: <input type="tel" name="phone"></label><br><br>
+
+    <label>Upload Resume: <input type="file" name="resume"></label><br><br>
+
+    <p>Skills:</p>
+    <input type="checkbox" name="skills" value="html"> HTML
+    <input type="checkbox" name="skills" value="css"> CSS
+    <input type="checkbox" name="skills" value="javascript"> JavaScript<br><br>
+
+    <label>Preferred Position:</label>
+    <select name="position">
+      <option value="frontend">Frontend Developer</option>
+      <option value="backend">Backend Developer</option>
+      <option value="fullstack">Fullstack Developer</option>
+    </select><br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female<br><br>
+
+    <label>About Yourself:</label><br>
+    <textarea name="about" rows="5" cols="30"></textarea><br><br>
+
+    <button type="submit">Apply</button>
+  </form>
+
+</body>
+</html>
+
+html practice:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice HTML</title>
+</head>
+<body>
+    <h1>Welcome to the course</h1>
+    <p>
+        Click <a href="https://www.example.com">here</a> to visit.
+    </p>
+    <p title="this is a tooltip">
+        hey what's up!
+    </p>
+    <p>
+        <button  style="background-color: chartreuse;">Submit</button>
+    </p>
+    <p>
+        <ul>
+            <li>apple</li>
+            <li>banana</li>
+            <li>cherry</li>
+        </ul>
+    </p>
+    <br><br>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+            <td>John</td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td>Harry</td>
+            <td>26</td>
+        </tr>
+    </table>
+    <br><br>
+    <form action="">
+        <label for="username">Username:</label><br>
+        <input type="text" name="username" id="username" placeholder="Enter username"><br><br>
+        <label for="password">Password:</label><br>
+        <input type="password" name="password" id="password" placeholder="Enter password"><br><br>
+    </form>
+    <br><br>
+    <form action="">
+        <label for="country">Select your country:</label><br>
+        <select name="country" id="country">
+            <option value="usa">USA</option>
+            <option value="canada">Canada</option>
+            <option value="uk">UK</option>
+        </select>
+    </form>
+    <br><br>
+    <img src="http://placehold.co/150" alt="Placeholder Image" width="150" height="150">
+    <br><br>
+    <a href="http://www.wikipedia.org">Visit Wikipedia</a>
+    <br><br>
+    <label for="progress">Progress</label><br>
+    <progress value="70" max="100"></progress>
+    
+</body>
+</html>
